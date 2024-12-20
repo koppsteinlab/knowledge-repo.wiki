@@ -8,7 +8,7 @@ The knowledge base is structured into three main categories.
 
 ### The cookiecutter template - consistency and reproducibility across research projects
 
-Use the standardized (cookiecutter template)[https://github.com/koppsteinlab/cookiecutter-bioinformatics-project] to have an organized structure for your different research projects and to make your workflows reproducible for everybody.
+Use the standardized [cookiecutter template](https://github.com/koppsteinlab/cookiecutter-bioinformatics-project) to have an organized structure for your different research projects and to make your workflows reproducible for everybody.
 
 ### Configurations for the UKD
 
