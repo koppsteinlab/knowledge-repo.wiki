@@ -83,7 +83,7 @@ mamba create -n cookiecutter_env cookiecutter
 conda activate cookiecutter_env 
 ```
 
-3. The [cookiecutter template](https://github.com/koppsteinlab/cookiecutter-bioinformatics-project) from the Koppstein Lab is located under the following path `gpfs/project/projects/KoppstBioCore/cookiecutter_template`. Don't touch this template folder! Go inside your analysis folder in `KoppstBioCore` with i.e. `cd analyses_username`.
+3. The [cookiecutter template](https://github.com/koppsteinlab/cookiecutter-bioinformatics-project) from the Koppstein Lab is located under the following path `/gpfs/project/projects/KoppstBioCore/cookiecutter_template`. Don't touch this template folder! Go inside your analysis folder in `KoppstBioCore` with i.e. `cd analyses_username`.
 
 4. With the `cookiecutter_template` folder, you can generate now a predefined folder structure in your own project folder, i.e. with 
 `cookiecutter ../cookiecutter_template`. Just provide as an argument to the activated cookiecutter environment, the path to the cookiecutter template with it's corresponding metadata and JSON file. The path here can be either absolute or relative (doesn't really matter). Just call the command above in your corresponding analysis folder, where you would like to set up the cookiecutter template.
