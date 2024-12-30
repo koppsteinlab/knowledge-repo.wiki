@@ -6,9 +6,9 @@ Here, we will gather all important configurations for using the UKD and DKFZ res
 
 The knowledge base is structured into three main categories.
 
-### The cookiecutter template - consistency and reproducibility across research projects
+### The cookiecutter template
 
-Use the standardized [cookiecutter template](https://github.com/koppsteinlab/cookiecutter-bioinformatics-project) to have an organized structure for your different research projects and to make your workflows reproducible for everybody.
+Use the standardized [cookiecutter template](https://github.com/koppsteinlab/cookiecutter-bioinformatics-project) to have a consistent folder structure for your research projects and to ensure reproducibility across workflows.
 
 ### Configurations for the UKD
 
