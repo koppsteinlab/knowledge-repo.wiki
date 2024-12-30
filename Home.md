@@ -8,7 +8,7 @@ The wiki is structured into two main categories.
 
 ### Configurations for the UKD
 
-Use these configuration files for running your workflows on the HHU HPC Cluster.
+Use these configuration files for running your workflows on HILBERT.
 
 ### Configurations for the DKFZ
 
