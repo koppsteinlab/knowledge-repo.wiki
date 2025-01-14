@@ -37,7 +37,7 @@ You can specify your versions in the given YAML file, i.e. with `mamba=X.X.X` an
 
 Great! Now you have access to Nextflow by activating the conda environment with `conda activate nextflow_env`.
 
-Before, we can actually run nf-core pipelines, we have to make some changes to our `~/.bashrc`, which will save us some future headache. 
+Before we can actually run nf-core pipelines, we have to make some changes to our `~/.bashrc`, which will save us some future headache. 
 
 You can make changes to this file with your favorite terminal text editors such as `nano`, `vim` or IDEs such as `Visual Studio Code`. 
 
