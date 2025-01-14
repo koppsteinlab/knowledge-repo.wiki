@@ -78,3 +78,20 @@ You can further include the following lines in your `~/.bashrc` to enable pipeli
 export NXF_DEBUG=1
 export APPTAINERENV_NXF_DEBUG=1
 ```
+
+## Running an example pipeline
+
+After setting all these parameters mentioned before, you can execute a nf-core pipeline like this:
+
+```
+nextflow run nf-core/rnaseq \
+    --input <SAMPLESHEET> \
+    --outdir <OUTDIR> \
+    --gtf <GTF> \
+    --fasta <GENOME FASTA> \
+    -profile <docker/singularity/.../institute>
+```
+
+Here, the run of the standardized nextflow rnaseq pipeline is demonstrated.
+Just make sure to provide here the `-c` argument with the `dkfz.config file`. 
+The [the default DKFZ config](https://github.com/nf-core/configs/blob/master/conf/dkfz.config) can be found here, but we need to add `clusterOptions = '-L /bin/bash'` to the executor to get it to source our variables.  
