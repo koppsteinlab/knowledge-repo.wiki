@@ -62,7 +62,7 @@ export APPTAINER_CACHEDIR=$MYHOME/.apptainer/cache
 
 Generally, you have limited space in your home directory (the default location of nextflow is $HOME/.nextflow).
 
-It is advisable to change the location of your default nextflow home directory in your `~.bashrc`, i.e. with
+It is advisable to change the location of your default nextflow home directory in your `~/.bashrc`, i.e. with
 
 ```bash
 export NXF_HOME=/omics/groups/<group OE number>/internal/$USER/.nextflow
