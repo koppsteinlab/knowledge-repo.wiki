@@ -95,4 +95,4 @@ nextflow run nf-core/rnaseq \
 Here, I demonstrated for example purposes the run of the standardized nextflow rnaseq pipeline. 
 
 Just make sure to provide here the `-c` argument with the default `dkfz.config file`. 
-The [default DKFZ config](https://github.com/nf-core/configs/blob/master/conf/dkfz.config) can be found here, but we need to add `clusterOptions = '-L /bin/bash'` to the executor to get it to source our variables.
+The default DKFZ config can be found [here]((https://github.com/nf-core/configs/blob/master/conf/dkfz.config), but we need to add `clusterOptions = '-L /bin/bash'` to the executor to get it to source our variables.
