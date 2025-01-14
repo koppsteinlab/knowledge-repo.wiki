@@ -30,7 +30,7 @@ dependencies:
   - nf-core
 ```
 
-The advantage of a YAML file here clearly lies in improved readability and reproducibility of your conda environment. 
+The advantage of a YAML file clearly lies here in improved readability and reproducibility of your conda environment. 
 You can specify your versions in the given YAML file, i.e. with `mamba=X.X.X` and share then the YAML file with one of your colleagues to install the exact same conda environment on their machine.
 
 *NOTE: X.X.X represents here the version of your tool. Be also aware of the two empty spaces in the YAML file!*
