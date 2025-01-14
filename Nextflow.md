@@ -43,7 +43,7 @@ You can make changes to this file with your favorite terminal text editors such 
 
 nf-core pipelines can depend on singularity images. Since you usually don't want to re-download these singularity images for each pipeline again, nextflow has an option to store and pull previously downloaded singularity images from a local cache directory. This saves you some lifetime and storage. :)
 
-To enable this option, add the following line to your `~/.bashrc`:
+To enable this option, add the following lines to your `~/.bashrc`:
 
 ```bash
 export MYHOME=/omics/groups/<group OE number>/internal/$USER
