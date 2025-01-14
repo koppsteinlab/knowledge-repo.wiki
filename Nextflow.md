@@ -57,7 +57,7 @@ Note that the nxf_singularity folder should already exist in the given filepath,
 You can also use Apptainer instead of Singularity, then you might add this to your `~/.bashrc`:
 
 ```bash
-export APPTAINER_CACHEDIR=$MYHOME/.apptainer/cache`
+export APPTAINER_CACHEDIR=$MYHOME/.apptainer/cache
 ```
 
 Generally, you have limited space in your home directory (the default location of nextflow is $HOME/.nextflow).
