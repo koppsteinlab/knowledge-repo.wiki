@@ -79,7 +79,7 @@ export NXF_DEBUG=1
 export APPTAINERENV_NXF_DEBUG=1
 ```
 
-### Running an example nf-core pipeline on the DKFZ Cluster
+## Running an example nf-core pipeline on the DKFZ Cluster
 
 After setting all these parameters as mentioned before, you can execute a nf-core pipeline like this:
 
