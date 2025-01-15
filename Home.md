@@ -6,12 +6,14 @@
 > Here, we will gather all important configurations for using the UKD and DKFZ resources, as well as generally important information for keeping the lab running. 
 
 > [!IMPORTANT]
-> ### The wiki is structured into two main categories.
+> The wiki is structured into two main categories.
 >
-> ### Configurations for the UKD
+> **Configurations for the UKD**
+>
 > Use these configuration files for running your workflows on HILBERT.
 >
-> ### Configurations for the DKFZ
+> **Configurations for the DKFZ**
+>
 > Use these configuration files for running your workflows on the DKFZ HPC Cluster.
 
 
