@@ -12,7 +12,7 @@
 > Use these configuration files for running your workflows on HILBERT.
 >
 > ### Configurations for the DKFZ
->
 > Use these configuration files for running your workflows on the DKFZ HPC Cluster.
->
-> 📌 You can access the articles on the right sidebar.
+
+
+📌 You can access the articles on the right sidebar.
