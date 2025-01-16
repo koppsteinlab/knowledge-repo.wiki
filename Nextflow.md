@@ -3,6 +3,8 @@
 ## What is Nextflow?
 [Nextflow](https://www.nextflow.io/) is a scalable and reproducible workflow management system similar to [Snakemake](https://snakemake.readthedocs.io/en/stable/#). Compared to Snakemake, which is based on Python, Nextflow is written in Groovy and Java. The bioinformatics community developed various computational Nextflow pipelines. These curated workflows are stored in a central location called nextflow core, also abbreviated as [nf-core](https://nf-co.re/).  nf-core can be installed for example via the package manager [conda](https://nf-co.re/docs/nf-core-tools/installation).
 
+If you want to learn more about the general structure of Nextflow pipelines, you can checkout the [Nextflow Training](https://training.nextflow.io/).
+
 ## Setting up Nextflow on the DKFZ Cluster
 
 To set up Nextflow on the DKFZ cluster, please install conda. A guide for the installation of conda can be found [here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html). Conda channel priorities (`conda-forge`, `bioconda`) need to be then configured as described [here](https://bioconda.github.io/).
