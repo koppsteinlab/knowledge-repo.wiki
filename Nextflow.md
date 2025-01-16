@@ -7,7 +7,7 @@ If you want to learn more about the Nextflow syntax, you can checkout the [Nextf
 
 ## Setting up Nextflow on the DKFZ Cluster
 
-To set up Nextflow on the DKFZ cluster, please install conda. A guide for the installation of conda can be found [here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html). Conda channel priorities (`conda-forge`, `bioconda`) need to be then configured as described [here](https://bioconda.github.io/).
+To set up Nextflow on the DKFZ cluster, please install conda. A guide for the installation of conda can be found [here](https://koesterlab.github.io/data-science-for-bioinfo/command_line/conda.html). Conda channel priorities (`conda-forge`, `bioconda`) need to be then configured as described [here](https://bioconda.github.io/).
 
 Now you have all your stuff together and are ready to setup Nextflow!
 
