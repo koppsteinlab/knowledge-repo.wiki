@@ -17,4 +17,4 @@
 > Use these configuration files for running your workflows on the DKFZ HPC Cluster.
 
 
-📌 You can access the articles on the right sidebar.
+📌 To access the articles, please click on the right sidebar "Quick Access".
