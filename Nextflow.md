@@ -7,9 +7,7 @@ nf-core can be installed for example via the package manager [conda](https://nf-
 
 ## Setting up Nextflow on the DKFZ Cluster
 
-To set up Nextflow on the DKFZ cluster, please install first [miniforge](https://github.com/conda-forge/miniforge). It comes with conda, which includes nowadays the libmamba solver set as default, and [mamba](https://github.com/mamba-org/mamba). 
-
-Mamba is just a fast drop in replacement for conda and it is able to resolve several dependency conflicts. It will automatically fetch the required versions of the tools. The commands of mamba and conda are similar, see also [here](https://www.biostars.org/p/9461665/) for more details. Make sure that you have your conda channel priorities (`conda-forge`, `bioconda`) correctly configured, have a brief look [here](https://bioconda.github.io/) on how to do this. 
+To set up Nextflow on the DKFZ cluster, please install conda. A guide for the installation of conda can be found [here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html). Conda channel priorities (`conda-forge`, `bioconda`) need to be then configured as described [here](https://bioconda.github.io/).
 
 Now you have all your stuff together and are ready to setup Nextflow!
 
