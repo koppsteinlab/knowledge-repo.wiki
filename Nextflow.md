@@ -1,15 +1,7 @@
 # Nextflow
 
 ## What is Nextflow?
-[Nextflow](https://www.nextflow.io/) is a scalable and reproducible workflow management system written in Groovy and Java using a custom domain-specific language (DSL). 
-
-It is centered around three main concepts: Processes, Channels, and Workflows.
-
-Nextflow processes get an input, process them, and generate an output.
-
-Processes can depend on other processes, thus these processes are connected by so-called channels.
-
-If processes are connected by these channels, we have a Nextflow Workflow.
+[Nextflow](https://www.nextflow.io/) is a scalable and reproducible workflow management system written in Groovy and Java using a custom domain-specific language (DSL). It is centered around three main concepts: Processes, Channels, and Workflows. Nextflow processes receive an input, perform computations, and produce an output. These processes can depend on one another, thus they are connected through so-called channels. When processes are linked together via these channels, they form a Nextflow workflow.
 
 If you want to learn more about the Nextflow syntax, you can checkout the [Nextflow Training](https://training.nextflow.io/).
 
