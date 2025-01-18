@@ -11,10 +11,10 @@ Processes can depend on other processes, thus these processes are connected by s
 
 If processes are connected by these channels, we have a Nextflow Workflow.
 
+If you want to learn more about the Nextflow syntax, you can checkout the [Nextflow Training](https://training.nextflow.io/).
+
 ## Where do I find Nextflow pipelines?
 The bioinformatics community developed various computational Nextflow pipelines. These curated workflows are stored in a central location called nextflow core, also abbreviated as [nf-core](https://nf-co.re/).  nf-core can be installed for example via the package manager [conda](https://nf-co.re/docs/nf-core-tools/installation).
-
-If you want to learn more about the Nextflow syntax, you can checkout the [Nextflow Training](https://training.nextflow.io/).
 
 ## Setting up Nextflow on the DKFZ Cluster
 
