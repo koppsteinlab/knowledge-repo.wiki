@@ -94,7 +94,7 @@ nextflow run nf-core/rnaseq \
     -profile <docker/singularity/.../institute>
 ```
 
-Here, I demonstrated for example purposes the run of the standardized nextflow rnaseq pipeline. 
+Here, I demonstrated for example purposes the run of the standardized nextflow [rnaseq](https://nf-co.re/rnaseq/) pipeline. 
 
 Just make sure to provide here `-profile singularity` along with `-c dkfz.config`.
 The default DKFZ config can be found [here](https://github.com/nf-core/configs/blob/master/conf/dkfz.config), but we need to add `clusterOptions = '-L /bin/bash'` to the executor to get it to source our variables, see also this [PR](https://github.com/koppsteinlab/cookiecutter-bioinformatics-project/pull/2).
