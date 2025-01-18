@@ -19,7 +19,7 @@ Now you have all your stuff together and are ready to setup Nextflow!
 To install a conda environment with Nextflow inside, execute the following command:
 
 ```bash
-mamba create -n nextflow_env python=3.12 nextflow nf-core
+conda create -n nextflow_env python=3.12 nextflow nf-core
 ```
 
 Alternatively, you could also create a YAML file which include the necessary dependencies and set up your conda environment with `conda env create -f nextflow.yaml`. The YAML file might look like this:
