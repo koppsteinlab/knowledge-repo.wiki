@@ -1,7 +1,18 @@
 # Nextflow
 
 ## What is Nextflow?
-[Nextflow](https://www.nextflow.io/) is a scalable and reproducible workflow management system similar to [Snakemake](https://snakemake.readthedocs.io/en/stable/#). Compared to Snakemake, which is based on Python, Nextflow is written in Groovy and Java. The bioinformatics community developed various computational Nextflow pipelines. These curated workflows are stored in a central location called nextflow core, also abbreviated as [nf-core](https://nf-co.re/).  nf-core can be installed for example via the package manager [conda](https://nf-co.re/docs/nf-core-tools/installation).
+[Nextflow](https://www.nextflow.io/) is a scalable and reproducible workflow management system written in Groovy and Java using a custom domain-specific language (DSL). 
+
+It is centered around three main concepts: Processes, Channels, and Workflows.
+
+Nextflow processes get an input, process them, and generate an output.
+
+Processes can depend on other processes, thus these processes are connected by so-called channels.
+
+If processes are connected by these channels, we have a Nextflow Workflow.
+
+## Where do I find Nextflow pipelines?
+The bioinformatics community developed various computational Nextflow pipelines. These curated workflows are stored in a central location called nextflow core, also abbreviated as [nf-core](https://nf-co.re/).  nf-core can be installed for example via the package manager [conda](https://nf-co.re/docs/nf-core-tools/installation).
 
 If you want to learn more about the Nextflow syntax, you can checkout the [Nextflow Training](https://training.nextflow.io/).
 
