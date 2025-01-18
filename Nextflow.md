@@ -27,8 +27,7 @@ Alternatively, you could also create a YAML file which include the necessary dep
 ```yaml
 name: nextflow_env
 dependencies:
-  - python
-  - mamba
+  - python=3.12
   - nextflow
   - nf-core
 ```
