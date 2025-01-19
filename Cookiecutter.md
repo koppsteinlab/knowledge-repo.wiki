@@ -67,14 +67,14 @@ The goal is to have a standardized folder structure to ensure consistency and re
 Here is a brief tutorial for setting up the cookiecutter template on HILBERT. 
  
 HILBERT is not directly connected to the internet, so there might be small differences in setting it up there compared to the DKFZ Cluster. 
-Make sure you have a package manager, i.e. `conda` or `mamba` installed beforehand and set the right channels (`conda-forge`, `bioconda`) and channel priorities in your `.condarc` file before following this tutorial. You can find a brief description on how to do this [here](https://bioconda.github.io/).
+Make sure you have a package manager, i.e. `conda` installed beforehand and set the right channels (`conda-forge`, `bioconda`) and channel priorities in your `.condarc` file before following this tutorial. You can find a brief description on how to do this [here](https://bioconda.github.io/).
 
 Here is a step-by-step guide:
 
 1. Setup the cookiecutter environment.
 
 ```bash
-mamba create -n cookiecutter_env cookiecutter
+conda create --name cookiecutter_env cookiecutter
 ```
 
 2. Activate your conda environment.
@@ -97,7 +97,7 @@ conda activate cookiecutter_env
 1. Make sure you have the cookiecutter environment installed. It is assumed that you've already setup `conda` and it's channels as described above.
 
 ```bash
-mamba create -n cookiecutter_env cookiecutter
+conda create --name cookiecutter_env cookiecutter
 ```
 
 2. Activate your conda environment.
